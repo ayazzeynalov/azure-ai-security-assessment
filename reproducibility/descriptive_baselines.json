@@ -1,0 +1,45 @@
+{
+  "always_supported": {
+    "correct": 19,
+    "total": 44,
+    "accuracy": 0.4318181818181818,
+    "macro_f1": 0.20105820105820105
+  },
+  "always_p1": {
+    "total": 44,
+    "singleton_priority_cases": 13,
+    "accuracy": 0.46153846153846156,
+    "macro_f1": 0.21052631578947367,
+    "per_class": {
+      "P1": {
+        "precision": 0.46153846153846156,
+        "recall": 1.0,
+        "f1": 0.631578947368421,
+        "support": 6
+      },
+      "P2": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 5
+      },
+      "P3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      }
+    },
+    "acceptable_set_agreement": 0.1590909090909091,
+    "ambiguous_references": 4,
+    "priority_coverage": 1.0,
+    "abstentions": 0,
+    "missing": 0,
+    "rejected": 0,
+    "p1_to_p3": 0,
+    "p1_to_abstention": 0,
+    "false_finding_prioritized": 10,
+    "not_applicable_correct": 0
+  },
+  "kind": "Post hoc distribution baselines only; no model fitting or inference"
+}

@@ -1,0 +1,19 @@
+{
+  "nsg": [
+    "NSG_RULES",
+    "NSG_PATH"
+  ],
+  "storage": [
+    "TLS_MIN"
+  ],
+  "logging": [
+    "LOGGING"
+  ],
+  "context": [
+    "RISK_CONTEXT"
+  ],
+  "historical": [
+    "NSG_RULES",
+    "NSG_PATH"
+  ]
+}

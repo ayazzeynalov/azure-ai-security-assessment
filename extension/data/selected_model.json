@@ -1,0 +1,15 @@
+{
+  "model": "gemma3:4b",
+  "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "status": "experimental_only",
+  "reason": "Highest source-based assistant review among four tested candidates. Slower and heavier than smaller models. All tested models produced unsupported or unsafe content; no unattended remediation is justified.",
+  "benchmarks": {
+    "qwen3:4b": "20261206T002943917885Z_model_benchmark",
+    "gemma3:4b": "20261206T003501197387Z_rag_comparison",
+    "qwen3:1.7b": "20261206T004931783100Z_model_benchmark",
+    "gemma3:1b": "20261206T004931783100Z_model_benchmark"
+  },
+  "reviewer": "Codex; non-independent, not human ground truth",
+  "human_validation": "pending",
+  "automatic_remediation": false
+}

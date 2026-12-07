@@ -1,0 +1,11 @@
+# New deterministic verification cases
+
+These 18 synthetic packets are authored from scratch for Stage 5, not copied from the E/C/R regression packets. New inputs cover source-port selection, destination CIDRs, outbound filtering, priority uniqueness across directions, reversed associated-layer blocking, IPv6 scope, TLS1_1, separate HTTPS state, invalid leap dates, category union across settings/destinations, unrelated telemetry and conflicting evidence.
+
+Expected technical outcomes and rationales are written in `data/references.jsonl` before executing the checker. `prepare_cases.py` imports only the standard library and does not derive outcomes from implementation output. The freeze records input, reference, protocol, implementation and source hashes. Preserve first-run outcomes, including failures; do not change expected labels to fit the implementation.
+
+Source keys refer to the existing pinned official snapshots under `extension/stage4/sources/`: NSG (direction/five-tuple, first matching priority, uniqueness by direction), PATH (each associated layer must allow), TLS_CONFIG (minimum-version property and TLS1_2 policy), and LOG (category/destination configuration and distinction from other telemetry). `V2_SCOPE` refers to the declared bounds in `extension/v2/README.md`; insufficient-evidence expectations for unsupported representations are application policy, not Azure service claims. Default rules use the v2 normalized wildcard representation; arbitrary ARM JSON is not supported.
+
+Claims tested: NSG permission for the selected supplied flow; a minimum TLS property below TLS1_2; required diagnostic categories missing configured destinations in supplied settings. None establishes live connectivity, negotiated TLS or ingestion. No priority labels are assigned.
+
+The author has inspected the implementation and earlier failures. This is a new, pre-specified deterministic verification set, not blind independent human/expert evaluation or a statistically independent real-world holdout. Once executed, it becomes inspected regression material. Synthetic names, capability lists and scope assertions remain authored evidence, not Azure exports. Any fix motivated by these cases must retain first-run results and be identified as development.

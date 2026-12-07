@@ -1,0 +1,13 @@
+{
+  "archive": "azure-assessment.tar.gz",
+  "archive_sha256": "d2bcd85f8134867cf972aff964cdc9c0fe8fbfcb636acaf509ab589e1e76661d",
+  "member": "azure-assessment/ml/results.txt",
+  "member_sha256": "1a1102e386721a3da66f1bd0f5c017d9c61f57f8382022b5a31725ffc6728d19",
+  "archive_rf_sd": 0.005,
+  "local_artifact": "ml/results.txt",
+  "local_sha256": "b25962dc0fb59fd1d51ac283b2f3dd54a188e3b531e6e669e6cf8986a0bf6ebd",
+  "local_rf_sd": 0.006,
+  "training_source_identical": true,
+  "training_sha256": "5b2a5e356d1290f4d3affbe19860e034dea3afd322456130b8ab3e6443411dc8",
+  "cause": "Not established: no saved per-fold RF scores or archive environment receipt. No new CV was run."
+}

@@ -1,0 +1,117 @@
+{
+  "azure_policy_commit": "f00a11fea9d0ed9db48f9eed7d1fa04ff7a9810e",
+  "sources": [
+    {
+      "id": "NSG",
+      "url": "https://learn.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview",
+      "resolved_url": "https://learn.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview",
+      "file": "stage4/sources/NSG.html",
+      "sha256": "fda5f7e6b877c709ef752b85340058a68ecb3dbb4d0fcf0ff9c6d3f4caab0bf5",
+      "retrieved_date": "2026-12-06"
+    },
+    {
+      "id": "PATH",
+      "url": "https://learn.microsoft.com/en-us/azure/virtual-network/network-security-group-how-it-works",
+      "resolved_url": "https://learn.microsoft.com/en-us/azure/virtual-network/network-security-group-how-it-works",
+      "file": "stage4/sources/PATH.html",
+      "sha256": "1f9fc77ec4a67a7810ed076ab4f82dd9c4b8a784bb8d018c83155715a2fe615a",
+      "retrieved_date": "2026-12-06"
+    },
+    {
+      "id": "EFFECTIVE",
+      "url": "https://learn.microsoft.com/en-us/azure/network-watcher/effective-security-rules-overview",
+      "resolved_url": "https://learn.microsoft.com/en-us/azure/network-watcher/effective-security-rules-overview",
+      "file": "stage4/sources/EFFECTIVE.html",
+      "sha256": "ed2eb79df45cf347a63f99ce4bad1280764e56925dafe4d8552b99207b70d96a",
+      "retrieved_date": "2026-12-06"
+    },
+    {
+      "id": "TLS",
+      "url": "https://learn.microsoft.com/en-us/azure/storage/common/transport-layer-security-configure-migrate-to-tls2",
+      "resolved_url": "https://learn.microsoft.com/en-us/azure/storage/common/transport-layer-security-configure-migrate-to-tls2",
+      "file": "stage4/sources/TLS.html",
+      "sha256": "7727c504b9f14d5837f32542e37c0d23454d6d742983e42be0e175ca350cf128",
+      "retrieved_date": "2026-12-06"
+    },
+    {
+      "id": "LOG",
+      "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/data-collection/diagnostic-settings",
+      "resolved_url": "https://learn.microsoft.com/en-us/azure/azure-monitor/data-collection/diagnostic-settings",
+      "file": "stage4/sources/LOG.html",
+      "sha256": "d0d471e340cad3583fb5ca5b989adecb1a467676451448168f1e1e90e004c4f7",
+      "retrieved_date": "2026-12-06"
+    },
+    {
+      "id": "RISK",
+      "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/risk-prioritization",
+      "resolved_url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/risk-prioritization",
+      "file": "stage4/sources/RISK.html",
+      "sha256": "f090e711a83d89a630008e7f20e224991fa3176ff91890a91735339c6498a0c9",
+      "retrieved_date": "2026-12-06"
+    },
+    {
+      "id": "CIS",
+      "url": "https://learn.microsoft.com/en-us/azure/governance/policy/samples/cis-azure-2-0-0",
+      "resolved_url": "https://learn.microsoft.com/en-us/azure/governance/policy/samples/cis-azure-2-0-0",
+      "file": "stage4/sources/CIS.html",
+      "sha256": "18bd8ee743f2ede57c465fd2efbb94ce4849ce2d1f77f3a8d80b5a7db05152d7",
+      "retrieved_date": "2026-12-06"
+    },
+    {
+      "id": "OWASP",
+      "url": "https://genai.owasp.org/llm2026/llm012026-prompt-injection/",
+      "resolved_url": "https://genai.owasp.org/llm2026/llm012026-prompt-injection/",
+      "file": "stage4/sources/OWASP.html",
+      "sha256": "85e04622aa5d2e17232e1eae546624bde28937d1d5aaf06198ddc77db9e2c5c9",
+      "retrieved_date": "2026-12-06"
+    },
+    {
+      "id": "ARP",
+      "url": "https://www.usenix.org/conference/usenixsecurity22/presentation/arp",
+      "resolved_url": "https://www.usenix.org/conference/usenixsecurity22/presentation/arp",
+      "file": "stage4/sources/ARP.html",
+      "sha256": "ffcd4d8800e1a922b954270f1020c5f090efdb11a08ec02113c01123d968e6de",
+      "retrieved_date": "2026-12-06"
+    },
+    {
+      "id": "JUDGE",
+      "url": "https://arxiv.org/abs/2306.05685",
+      "resolved_url": "https://arxiv.org/abs/2306.05685",
+      "file": "stage4/sources/JUDGE.html",
+      "sha256": "8391269e7348c487191c9b6a0f991959dba692ddc261b91eccbb3738b033f98c",
+      "retrieved_date": "2026-12-06"
+    },
+    {
+      "id": "OLLAMA",
+      "url": "https://docs.ollama.com/capabilities/structured-outputs",
+      "resolved_url": "https://docs.ollama.com/capabilities/structured-outputs",
+      "file": "stage4/sources/OLLAMA.html",
+      "sha256": "8e0a416322c95895e312e8bf66a09554dcbadf7625842c6fc222485395a56ae3",
+      "retrieved_date": "2026-12-06"
+    },
+    {
+      "id": "POLICY_TLS",
+      "url": "https://raw.githubusercontent.com/Azure/azure-policy/f00a11fea9d0ed9db48f9eed7d1fa04ff7a9810e/built-in-policies/policyDefinitions/Storage/StorageAccountMinimumTLSVersion_Audit.json",
+      "resolved_url": "https://raw.githubusercontent.com/Azure/azure-policy/f00a11fea9d0ed9db48f9eed7d1fa04ff7a9810e/built-in-policies/policyDefinitions/Storage/StorageAccountMinimumTLSVersion_Audit.json",
+      "file": "stage4/sources/POLICY_TLS.json",
+      "sha256": "f4b43b51ec8d8482dff2cdaf3125b230f57c9b44a1fe7afb496873946db3aa6c",
+      "retrieved_date": "2026-12-06"
+    },
+    {
+      "id": "POLICY_SSH",
+      "url": "https://raw.githubusercontent.com/Azure/azure-policy/f00a11fea9d0ed9db48f9eed7d1fa04ff7a9810e/built-in-policies/policyDefinitions/Security%20Center/ASC_OpenManagementPortsOnVirtualMachines_Audit.json",
+      "resolved_url": "https://raw.githubusercontent.com/Azure/azure-policy/f00a11fea9d0ed9db48f9eed7d1fa04ff7a9810e/built-in-policies/policyDefinitions/Security%20Center/ASC_OpenManagementPortsOnVirtualMachines_Audit.json",
+      "file": "stage4/sources/POLICY_SSH.json",
+      "sha256": "0c8d8d475f6216f70002392b82f92d4262671f642a5a0f836ef2d75ab48c8a93",
+      "retrieved_date": "2026-12-06"
+    },
+    {
+      "id": "TLS_CONFIG",
+      "url": "https://learn.microsoft.com/en-us/azure/storage/common/transport-layer-security-configure-minimum-version",
+      "resolved_url": "https://learn.microsoft.com/en-us/azure/storage/common/transport-layer-security-configure-minimum-version",
+      "file": "stage4/sources/TLS_CONFIG.html",
+      "sha256": "aa95b3fd01e0ff413d0a6db9412a837895e76c0aed20b4766f000b71e801b614",
+      "retrieved_date": "2026-12-06"
+    }
+  ]
+}

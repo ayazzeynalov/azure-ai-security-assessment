@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+target/
+.DS_Store
+.env
+*.pem
+*.key
+extension/v3/results/
+
+extension/stage4/sources/
+extension/data/document_sources/
+extension/data/documents.jsonl
+extension/results/

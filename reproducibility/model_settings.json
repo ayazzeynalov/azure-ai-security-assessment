@@ -1,0 +1,36 @@
+{
+  "saved_all_data": {
+    "scaler_samples": 17204,
+    "classes": [
+      0,
+      1,
+      2
+    ],
+    "settings": {
+      "C": 1.0,
+      "class_weight": null,
+      "max_iter": 2000,
+      "penalty": "deprecated",
+      "random_state": null,
+      "solver": "lbfgs",
+      "tol": 0.0001
+    }
+  },
+  "training_only_reproduction": {
+    "scaler_samples": 13677,
+    "classes": [
+      0,
+      1,
+      2
+    ],
+    "settings": {
+      "C": 1.0,
+      "class_weight": null,
+      "max_iter": 2000,
+      "penalty": "deprecated",
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001
+    }
+  }
+}

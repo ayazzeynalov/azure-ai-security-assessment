@@ -1,0 +1,3 @@
+# Reproducibility
+
+Claims refer to original relative paths in the research archive. Personal home prefixes in these derivative JSON records are replaced by placeholders; numerical values and original source hashes are retained. The original records and raw outputs are unchanged in the archive. The protected manifest and Stage 4 freeze are original full-project manifests, not a claim that omitted binaries or historical runners are bundled. PACKAGE_FILES.json verifies the portable package. The 212 replay packets are labelled derivatives with original record hashes; they are inspected regressions, not new inference.

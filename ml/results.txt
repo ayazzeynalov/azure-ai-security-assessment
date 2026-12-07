@@ -1,0 +1,28 @@
+Rules: 239  synthetic scans: 400  failing checks (samples): 17204
+Priority distribution: P3 - later=4582, P2 - soon=5962, P1 - fix now=6660
+
+5-fold GroupKFold CV on the training scans (macro F1):
+  Logistic Regression  0.802 ± 0.003
+  Gaussian NB          0.614 ± 0.014
+  Decision Tree        0.777 ± 0.006
+  Random Forest        0.792 ± 0.006
+  Gradient Boosting    0.796 ± 0.005
+
+Hold-out test (3527 failing checks from 80 unseen scans):
+  Baseline (Risk Level only)  accuracy 0.576  macro F1 0.521
+  Logistic Regression         accuracy 0.802  macro F1 0.803
+
+              precision    recall  f1-score   support
+
+  P3 - later      0.849     0.818     0.834       964
+   P2 - soon      0.685     0.755     0.718      1174
+P1 - fix now      0.886     0.832     0.858      1389
+
+    accuracy                          0.802      3527
+   macro avg      0.807     0.802     0.803      3527
+weighted avg      0.809     0.802     0.805      3527
+
+Top-5 of each scan that are truly P1:  sorted by Risk Level 73.5%   sorted by ML 97.8%
+Most important features: risk_rank 0.253, frac_prod 0.163, kw_exposure 0.112, kw_auth 0.063, frac_dev 0.043
+
+Saved ml/model.joblib (Logistic Regression) and ml/demo_scan.xlsx

@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-12-07T10:32:54.417430+00:00",
+  "cases": 18,
+  "implementation_executed": false,
+  "files": {
+    "v2/stage5/data/cases.jsonl": "7014021202d4abfc7db13a540d7bf2f133d81cd0a00d7b0c52aee5265b7eabc0",
+    "v2/stage5/data/references.jsonl": "5d74374e5b2af7940ebee415e404971b547d4b741ad212b589a1a5a651289bb4",
+    "v2/stage5/PROTOCOL.md": "ce4aee9b3343792931cfc4140bace1a26890934414352a22a4d25ed179516a20",
+    "v2/stage5/prepare_cases.py": "a5a5586a04fa408b5723c102c70148cdfa5f4d8946ee37c7cc54398fa19fdc18",
+    "v2/technical.py": "442c43b8575748bb44e6c20e346e69a3ebf60a3c87473a9cc3cd50fb68a8bab0",
+    "v2/README.md": "bc41348d4200cd424409592b2721569c64c22a804c20917aba7ac19d68261538",
+    "stage4/sources/NSG.html": "fda5f7e6b877c709ef752b85340058a68ecb3dbb4d0fcf0ff9c6d3f4caab0bf5",
+    "stage4/sources/PATH.html": "1f9fc77ec4a67a7810ed076ab4f82dd9c4b8a784bb8d018c83155715a2fe615a",
+    "stage4/sources/TLS_CONFIG.html": "aa95b3fd01e0ff413d0a6db9412a837895e76c0aed20b4766f000b71e801b614",
+    "stage4/sources/LOG.html": "d0d471e340cad3583fb5ca5b989adecb1a467676451448168f1e1e90e004c4f7"
+  },
+  "note": "New inputs, not an independent evaluator or population sample. Expectations were authored before running these cases."
+}

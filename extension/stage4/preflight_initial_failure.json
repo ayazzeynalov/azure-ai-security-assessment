@@ -1,0 +1,7 @@
+{
+  "phase": "pre-freeze harness test",
+  "tests_run": 49,
+  "errors": 1,
+  "error": "KeyError project_template_action in new corpus adapter",
+  "resolution": "Added concise conditional project_template_action mapping; no model predictions had run."
+}

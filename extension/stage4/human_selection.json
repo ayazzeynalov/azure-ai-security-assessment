@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "random_final_cases": [
+    "E02",
+    "E07",
+    "E08",
+    "E09",
+    "E15",
+    "E16",
+    "E18",
+    "E41"
+  ],
+  "disputed_calibration_cases": [
+    "C03",
+    "C07"
+  ],
+  "additional_disagreements": "Up to two largest method/reference disagreements after evaluation."
+}
