@@ -181,3 +181,36 @@ The project builds on Kuzey Arda Bulut's [Azure security scanner](https://github
 ## License
 
 GNU General Public License v3.0. See [LICENSE](LICENSE).
+
+## Original Scanner and ML Workflow
+
+The original Rust scanner supports 239 security checks
+across seven Azure service categories.
+
+### Full Azure assessment
+
+Requires Rust, Azure CLI and an authorized Azure subscription.
+
+```bash
+az login
+az account show
+cargo run --release
+```
+
+### Offline ML demonstration
+
+```bash
+python ml/prioritizer.py ml/demo_scan.xlsx
+```
+
+The synthetic demo contains 239 checks and 10 failed checks.
+A formatted presentation copy is available in
+ml/demo_scan_formatted.xlsx.
+
+The trained model is already included.
+
+The nsg-test directory contains separate controlled Azure
+network security experiments covering 18 checks.
+
+See [ML documentation](ml/README.md) and
+[original scanner documentation](docs/original_scanner.md).

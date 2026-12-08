@@ -12,3 +12,6 @@ extension/stage4/sources/
 extension/data/document_sources/
 extension/data/documents.jsonl
 extension/results/
+
+/scan.xlsx
+*_prioritized.csv
